@@ -48,3 +48,4 @@ Thumbs.db
 # Optional (frontend)
 # =========================
 coverage/
+.env
